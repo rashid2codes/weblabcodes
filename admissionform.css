@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #edf2f8;
+    padding: 25px 12px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px #0002;
+}
+
+header {
+    background: linear-gradient(135deg, #102e50, #2678b8);
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+header img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    background: white;
+    border-radius: 50%;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+header p {
+    margin-bottom: 8px;
+}
+
+header span {
+    font-size: 13px;
+    color: #dcecff;
+}
+
+form {
+    padding: 25px;
+}
+
+h2 {
+    color: #15578b;
+    font-size: 19px;
+    margin: 25px 0 17px;
+    padding-left: 10px;
+    border-left: 4px solid #2684c7;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.full {
+    grid-column: 1 / -1;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 7px;
+    color: #333;
+}
+
+input, select, textarea {
+    padding: 11px;
+    border: 1px solid #ccd5df;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 100%;
+    outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #2678b8;
+    box-shadow: 0 0 4px #2678b855;
+}
+
+.declaration {
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+.declaration input {
+    width: auto;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+button {
+    flex: 1;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    background: #1769a9;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #104b7d;
+}
+
+button.reset {
+    background: #e2e8ef;
+    color: #333;
+}
+
+footer {
+    text-align: center;
+    background: #f1f5f9;
+    color: #555;
+    padding: 18px;
+    font-size: 12px;
+}
+
+@media(max-width: 600px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        padding: 18px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+}
